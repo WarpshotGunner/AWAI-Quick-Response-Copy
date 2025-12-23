@@ -1,0 +1,27 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.AWAIQuickResponse" parent="Theme.MaterialComponents.DayNight.DarkActionBar">
+        <!-- Custom Colors -->
+        <item name="android:statusBarColor">@color/green</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="windowActionBar">false</item>
+        <item name="windowNoTitle">true</item>
+        <item name="colorPrimary">@color/green</item>
+        <item name="colorSecondary">@color/white</item>
+
+        <!-- Fix (Disable Material auto-tinting of buttons) -->
+        <item name="backgroundTint">@null</item>
+        <item name="rippleColor">@null</item>
+        <item name="elevation">0dp</item>
+
+
+
+
+
+    </style>
+    <style name="CustomSwitchStyle" parent="Widget.MaterialComponents.CompoundButton.Switch">
+        <item name="thumbTint">@color/white</item>
+        <item name="trackTint">@color/lightGreen</item>
+        <item name="android:textColor">@color/white</item>
+    </style>
+</resources>

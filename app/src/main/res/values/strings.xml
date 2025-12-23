@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">AWAI Quick Response</string>
+
+    <!-- Home Page Strings -->
+    <!-- toolbar strings -->
+    <string name="home_header">Home</string>
+    <string name="language_label">Language: </string>
+    <!-- main strings -->
+    <string name="message_button">Create\nMessage</string>
+    <string name="emergency_button">Emergency\nHelp</string>
+    
+    <!-- burger menu strings -->
+    <string name="menu_header">Menu</string>
+    
+    <!-- profile strings -->
+    <string name="profile_header">Profile</string>
+    <string name="details_header">My Details</string>
+    <string name="first_hint">First Name</string>
+    <string name="middle_hint">Middle Name/s</string>
+    <string name="last_hint">Last Name</string>
+    <string name="dob_label">Date of Birth:</string>
+    <string name="dob_button">Select a date</string>
+    <string name="place_label">Current Place of Care:</string>
+    <string name="place_hint">123 Example St</string>
+    <string name="caregiver_label">Current Caregivers:</string>
+    <string name="caregiver_hint">Jane Doe</string>
+    <string name="caregiver_button">Add Caregiver</string>
+    <string name="profile_contacts_header">Contacts:</string>
+    <string name="add_contact_button">Add Contact</string>
+    <string name="cancel_button">Cancel</string>
+    <string name="save_button">Save</string>
+    <string name="date_picker_label">Select a date</string>
+    <string name="cancel_alert_main">Do you want to save changes before leaving the profile screen?</string>
+    <string name="contact_alert_header">Leave Without Saving?</string>
+    <string name="contact_alert_main">Do you want to save changes before going to contact screen?</string>
+    <string name="dont_save_button">Don\'t Save</string>
+    <string name="changes_saved_header">Profile Changes Saved</string>
+    <string name="changes_saved_main">Your profile changes have been saved</string>
+    <string name="ok_button">OK</string>
+    <string name="exit_button">Exit</string>
+    <string name="stay_button">Stay</string>
+
+    <!-- contact page strings-->
+    <string name="contact_page_header">Contact</string>
+    <string name="contact_header">Contact Details</string>
+    <string name="relationship_label">Relationship to user:</string>
+    <string name="relationship_hint">Grandmother/Case Worker</string>
+    <string name="appointed_label">Appointed by Oranga Tamariki?:</string>
+    <string name="emergency_contact_label">Emergency Contact?:</string>
+    <string name="numbers_label">Contact Numbers:</string>
+    <string name="numbers_hint">123 456 7890</string>
+    <string name="add_number_button">Add Number</string>
+    <string name="delete_button">Delete</string>
+
+    <!-- message send page strings -->
+    <string name="message_page_header">Message</string>
+    <string name="message_label">Message:</string>
+    <string name="send_message_button">Send\nMessage</string>
+    <string name="message_preview">I need help now…</string>
+    <string name="name_placeholder">Contact Name</string>
+
+    <!-- About Page strings -->
+    <string name="about_title">About AWAI</string>
+    <string name="label_vision">Vision Statement:</string>
+    <string name="label_mission">Mission (Summary):</string>
+    <string name="label_app_functionality">App Functionality:</string>
+    <string name="about_app_description_heading">About AWAI:\nAwhi Whanau, Awhi Iwi</string>
+    <string name="about_vision">
+        Our vision is to cultivate resilient and empowered communities where every tamariki, whānau and iwi thrives, guided by principles from Awhi Whanau, Awhi Iwi. Through innovative digital solutions seeded in Māori values, we envision a future where every child is supported, every family is strengthened, and every community is united in prosperity and well-being.
+    </string>
+    <string name="about_mission">
+        Our mission is to uphold Māori values in caring for tamariki, addressing systemic issues in social services through innovative digital solutions. Collaborating with Iwi and government, we aim to empower Whānau, advance Māori social work, and promote inclusive societies globally.
+    </string>
+    <string name="about_app_functionality">
+        The AWAI Quick Response app is a prototype solution designed to provide crucial information and immediate contact options related to the Escorting of Tamariki (5-12) and Rangatahi (13-17) from their place of care, supporting parents and caregivers. The app facilitates both quick crisis response and easy access to legal and procedural information regarding the Escorting process.
+    </string>
+    <string name="about_team_heading">Our Design Team</string>
+    <string name="about_team_member_photo_desc">Team member profile photo placeholder</string>
+    <string name="about_team_member_aum">Aum</string>
+    <string name="about_team_member_angus">Angus</string>
+    <string name="about_team_member_koell">Koell</string>
+    <string name="about_team_member_kooti">Kooti</string>
+    <string name="about_team_member_hamish">Hamish</string>
+    <string name="team_role_aum">Developer</string>
+    <string name="team_role_angus">Developer</string>
+    <string name="team_role_koell">Developer</string>
+    <string name="team_role_kooti">Developer</string>
+    <string name="team_role_hamish">Developer</string>
+
+    <!-- Quiz -->
+    <string name="btnYesLabel">Yes</string>
+    <string name="btnNoLabel">No</string>
+    <string name="btnNextLabel">Next</string>
+
+    <!-- Selector -->
+    <string name="sliderHeaderLabel">Select Person\nTo Contact</string>
+
+
+</resources>

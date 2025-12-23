@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">AWAI Whakahoki Tere</string>
+
+    <!-- Home Page Strings -->
+    <!-- toolbar strings -->
+    <string name="home_header">Kāinga</string>
+    <string name="language_label">Reo:</string>
+
+    <!-- main strings -->
+    <string name="message_button">Hanga\nKarere</string>
+    <string name="emergency_button">Āwhina\nWhakahōhā</string>
+
+    <!-- burger menu strings -->
+    <string name="menu_header">Rārangi Kai</string>
+
+    <!-- profile strings -->
+    <string name="profile_header">Kōtaha</string>
+    <string name="details_header">Ōku Taipitopito</string>
+    <string name="first_hint">Ingoa Tuatahi</string>
+    <string name="middle_hint">Ingoa Waenga</string>
+    <string name="last_hint">Ingoa Whakamutunga</string>
+    <string name="dob_label">Rā Whānau:</string>
+    <string name="dob_button">Kōwhiri rā</string>
+    <string name="place_label">Wāhi Tiaki o Nāianei:</string>
+    <string name="place_hint">123 Tauira St</string>
+    <string name="caregiver_label">Kaitiaki o Nāianei:</string>
+    <string name="caregiver_hint">Jane Doe</string>
+    <string name="caregiver_button">Tāpiri Kaitiaki</string>
+    <string name="profile_contacts_header">Ngā Hoapā:</string>
+    <string name="add_contact_button">Tāpiri Hoapā</string>
+    <string name="cancel_button">Whakakore</string>
+    <string name="save_button">Tiaki</string>
+    <string name="date_picker_label">Kōwhiri rā</string>
+    <string name="cancel_alert_main">Kei te hiahia koe ki te tiaki i ngā panonitanga i mua i te wehenga atu i te mata kōtaha?</string>
+    <string name="contact_alert_header">Waiho Kāore i Tiakina?</string>
+    <string name="contact_alert_main">Kei te hiahia koe ki te tiaki i ngā panonitanga i mua i te haere ki te mata Hoapā?</string>
+    <string name="dont_save_button">Kaua e Tiaki</string>
+    <string name="changes_saved_header">Kua Tiakina ngā Panonitanga</string>
+    <string name="changes_saved_main">Kua tiakina ō panonitanga kōtaha</string>
+    <string name="ok_button">Āe</string>
+    <string name="exit_button">Waiho</string>
+    <string name="stay_button">Noho</string>
+
+    <!-- contact page strings -->
+    <string name="contact_page_header">Hoapā</string>
+    <string name="contact_header">Taipitopito Hoapā</string>
+    <string name="relationship_label">Hononga ki te kaiwhakamahi:</string>
+    <string name="relationship_hint">Kuia/Kaimahi</string>
+    <string name="appointed_label">I tohua e Oranga Tamariki?:</string>
+    <string name="emergency_contact_label">Hoapā Whakahōhā?:</string>
+    <string name="numbers_label">Ngā Tau Waea:</string>
+    <string name="numbers_hint">123 456 7890</string>
+    <string name="add_number_button">Tāpiri Tau</string>
+    <string name="delete_button">Muku</string>
+
+    <!-- message send page strings -->
+    <string name="message_page_header">Karere</string>
+    <string name="message_label">Karere:</string>
+    <string name="send_message_button">Tukua\nKarere</string>
+    <string name="message_preview">Kei te hiahia āwhina ināianei…</string>
+    <string name="name_placeholder">Ingoa Hoapā</string>
+
+    <!-- About Page strings -->
+    <string name="about_title">Mō AWAI</string>
+    <string name="label_vision">Matakite:</string>
+    <string name="label_mission">Mīhana (Whakarāpopototanga):</string>
+    <string name="label_app_functionality">Ngā Mahi o te Taupānga:</string>
+    <string name="about_app_description_heading">Mō AWAI:\nAwhi Whānau, Awhi Iwi</string>
+    <string name="about_vision">
+        Ko tā mātou matakite he whakatipu i ngā hapori manawaroa, whai mana hoki, e puāwai ana ngā tamariki, whānau me ngā iwi katoa, e arahina ana e ngā mātāpono o Awhi Whānau, Awhi Iwi. Mā ngā rongoā matihiko auaha e ū ki ngā uara Māori, ka kite mātou i tētahi anamata e tautokona ana ngā tamariki, e whakapakari ana i ngā whānau, ā, e kotahi ana ngā hapori i te oranga me te toiora.
+    </string>
+    <string name="about_mission">
+        Ko tā mātou mīhana he whakakaha i ngā uara Māori i roto i te tiaki tamariki, me te whakatika i ngā take pūnaha i roto i ngā ratonga pāpori mā ngā rongoā matihiko auaha. Mā te mahi ngātahi me ngā iwi me te kāwanatanga, ka whakakaha mātou i ngā whānau, ka whakatairanga i te mahi pāpori Māori, ā, ka tautoko i ngā hapori whakauru puta noa i te ao.
+    </string>
+    <string name="about_app_functionality">
+        Ko te taupānga AWAI Whakahoki Tere he tauira rongoā i hangaia hei tuku pārongo nui me ngā kōwhiringa whakapā tere mō te Kawe Tamariki (5-12) me Rangatahi (13-17) i tō rātou wāhi tiaki, hei tautoko i ngā mātua me ngā kaitiaki. Ka āhei te taupānga ki te urupare ohotata me te uru ngāwari ki ngā pārongo ā-ture me ngā tukanga mō te Kawe.
+    </string>
+    <string name="about_team_heading">Tō Mātou Rōpū Hoahoa</string>
+    <string name="about_team_member_photo_desc">Whakaahua kiritaki o te mema rōpū</string>
+    <string name="about_team_member_aum">Aum</string>
+    <string name="about_team_member_angus">Angus</string>
+    <string name="about_team_member_koell">Koell</string>
+    <string name="about_team_member_kooti">Kooti</string>
+    <string name="about_team_member_hamish">Hamish</string>
+    <string name="team_role_aum">Kaihoahoa</string>
+    <string name="team_role_angus">Kaihoahoa</string>
+    <string name="team_role_koell">Kaihoahoa</string>
+    <string name="team_role_kooti">Kaihoahoa</string>
+    <string name="team_role_hamish">Kaihoahoa</string>
+
+    <!-- Quiz -->
+    <string name="btnYesLabel">Āe</string>
+    <string name="btnNoLabel">Kāo</string>
+    <string name="btnNextLabel">Whai muri</string>
+
+    <!-- Selector -->
+    <string name="sliderHeaderLabel">Tīpakohia te Tangata\nKi te Whakapā</string>
+
+</resources>
