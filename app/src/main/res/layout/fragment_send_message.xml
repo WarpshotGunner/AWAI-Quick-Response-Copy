@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/sendMessegeScreen"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="24dp"
+    android:fitsSystemWindows="true">
+
+    <TextView
+        android:id="@+id/ContactLabel"
+        android:layout_marginTop="?attr/actionBarSize"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="@string/name_placeholder"
+        android:textStyle="bold"
+        android:textSize="24sp"
+        android:textColor="#111111"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent"/>
+
+    <TextView
+        android:id="@+id/MessageBoxLabel"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/message_label"
+        android:textStyle="bold"
+        android:textSize="16sp"
+        android:textColor="#111111"
+        android:layout_marginTop="16dp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/ContactLabel"/>
+
+    <EditText
+        android:id="@+id/MessageBox"
+        android:layout_width="0dp"
+        android:layout_height="160dp"
+        android:layout_marginTop="8dp"
+        android:padding="12dp"
+        android:gravity="top|start"
+        android:text="@string/message_preview"
+        android:background="@drawable/ic_message_box"
+        android:inputType="textMultiLine"
+        android:overScrollMode="never"
+        android:scrollbars="vertical"
+        android:maxLines="8"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/MessageBoxLabel" />
+
+    <Button
+        android:id="@+id/btnSendMessage"
+        style="@style/Base.Theme.AWAIQuickResponse"
+        android:layout_width="150dp"
+        android:layout_height="150dp"
+        android:layout_marginTop="140dp"
+        android:background="@drawable/ic_red_circle"
+        android:gravity="center"
+        android:text="@string/send_message_button"
+        android:textAlignment="center"
+        android:textColor="@android:color/white"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.497"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/MessageBox" />
+</androidx.constraintlayout.widget.ConstraintLayout>

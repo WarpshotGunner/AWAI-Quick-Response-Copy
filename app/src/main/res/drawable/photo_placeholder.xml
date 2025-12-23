@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- This defines a simple circle shape for the team member photo placeholder. -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="oval">
+
+    <!-- Use a color that offers better contrast than 'colorSurfaceVariant'.
+         'colorSecondaryContainer' is a good, themed choice for a neutral element. -->
+    <solid android:color="?attr/colorSecondaryContainer" />
+
+    <!-- Add a subtle stroke (border) to guarantee contrast with the surrounding card background. -->
+    <stroke
+        android:width="2dp"
+        android:color="?attr/colorOutline" />
+
+</shape>

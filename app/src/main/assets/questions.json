@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1,
+    "question": "Are you hurt?",
+    "options": [ "Yes","No"],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 2,
+    "question": "Do you feel safe?",
+    "options": ["Yes", "No"],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 3,
+    "question": "Do you need help right now? ",
+    "options": ["Yes", "No"],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 4,
+    "question": "Are you with someone you trust? ",
+    "options": ["Yes", "No"],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 5,
+    "question": "Do you want someone to come get you?",
+    "options": ["Yes", "No"],
+    "correctAnswerIndex": 0
+  },
+  {
+    "id": 6,
+    "question": "Do you want to message someone you trust?",
+    "options": ["Yes", "No"],
+    "correctAnswerIndex": 0
+  }
+]

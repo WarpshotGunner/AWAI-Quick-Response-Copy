@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">AWAI Quick Response</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+
+    <!-- AWAI About Page - New Content & Structure -->
+    <string name="about_title">About AWAI / Mō AWAI</string>
+
+    <string name="label_whakatauki">Whakatauki (Our Phrase):</string>
+    <string name="label_vision">Vision Statement:</string>
+    <string name="label_mission_full">Full Mission Statement:</string>
+    <string name="label_objectives">Key Objectives:</string>
+
+    <!-- Whakatauki -->
+    <string name="about_whakatauki_english">E tipu e rea mo ngã rà o tō ao – Thrive in the days destined to you.</string>
+    <string name="about_whakatauki_maori">E tipu e rea mo ngã rà o tō ao</string>
+
+    <!-- AWAI Vision Statement - English -->
+    <string name="about_vision_english">
+        Our vision is to cultivate resilient and empowered communities where every tamariki, whānau and iwi thrives, guided by principles from Awhi Whanau, Awhi Iwi. Through innovative digital solutions seeded in Māori values, we envision a future where every child is supported, every family is strengthened, and every community is united in prosperity and well-being.
+    </string>
+
+    <!-- AWAI Vision Statement - Translation -->
+    <string name="about_vision_maori">
+        Ko tā mātou whakakitenga he poipoi i ngā hapori mārō, e whai mana ana, e kōkiri ana ia tamariki, ia whānau, ia iwi, i raro i ngā mātāpono o Awhi Whānau, Awhi Iwi. Mā ngā otinga matihiko auaha i ruia ki roto i ngā uaratanga Māori, ka whai tirohanga mātou ki te anamata e tautokona ai ia tamaiti, e whakakaha ai ia whānau, ā, e kotahi ai ia hapori i roto i te whai rawa me te oranga.
+    </string>
+
+    <!-- AWAI Mission Statement Full - English -->
+    <string name="about_mission_full_english">
+        Our mission is to honour the significance of tamariki as taonga, recognizing the collective responsibility to awhi them in Aotearoa New Zealand. Grounded in Māori social justice principles, we strive to uphold the obligations outlined in the Treaty of Waitangi and international conventions, safeguarding children\'s rights, and family ties. We address the systemic failures in current social services with a focus on the welfare of tamariki in State care, we aim to collaborate with Iwi, government agencies, and communities to enhance accessibility and effectiveness while ensuring the protection and empowerment of tamariki and Whānau. Through our efforts, we seek to advance scholarly knowledge of Māori social work and justice, promote inclusive societies globally, community engagement and collaboration.
+    </string>
+
+    <!-- AWAI Mission Statement Full  Translation -->
+    <string name="about_mission_full_maori">
+        Ko tā mātou aronga matua he whakanui i te hiranga o ngā tamariki hei taonga, me te mōhio ki te kawenga ngātahi ki te awhi i a rātou ki Aotearoa. E hāngai ana ki ngā mātāpono o te tika pāpori Māori, ka whakapau kaha mātou ki te whakatutuki i ngā herenga o Te Tiriti o Waitangi me ngā kawenata o te ao, me te tiaki i ngā tika o ngā tamariki me ngā here whānau. Ka whakatika mātou i ngā korenga pūnaha i roto i ngā ratonga pāpori o nāianei me te aro ki te oranga o ngā tamariki kei roto i te manaaki a te Kāwanatanga, mā te mahi ngātahi me ngā Iwi me ngā pokapū kāwanatanga.
+    </string>
+
+    <!-- AWAI Objectives - English  -->
+    <string name="about_objectives_english">
+        \n1. Develop and implement innovative digital solutions imbedded in Māori values and culture to address systemic issues in social services, particularly concerning the welfare of tamariki in State care.
+        \n2. Collaborate with Iwi, government agencies, and communities to enhance the accessibility and effectiveness of social services, ensuring the protection and empowerment of Tamariki and Whānau.
+        \n3. Advance scholarly knowledge and understanding of Māori social work and justice by integrating Māori knowledge into app design and research methodologies.
+        \n4. Promote inclusive societies globally by advocating for the rights and well-being of children, leveraging technology and indigenous approaches.
+        \n5. Facilitate community engagement and collaboration through digital platforms and initiatives, establishing hubs for ongoing research and dialogue on indigenous development and child welfare.
+    </string>
+
+    <!-- AWAI Objectives Translat -->
+    <string name="about_objectives_maori">
+        \n1. Te whakawhanake me te whakatinana i ngā otinga matihiko auaha i roto i ngā uaratanga me te ahurea Māori hei whakatika i ngā take pūnaha i roto i ngā ratonga pāpori, inarā, e pā ana ki te oranga o ngā tamariki kei roto i te manaaki a te Kāwanatanga.
+        \n2. Te mahi ngātahi me ngā Iwi, ngā pokapū kāwanatanga, me ngā hapori ki te whakarei ake i te wātea me te whai hua o ngā ratonga pāpori, me te whakarite i te tiaki me te whakamana i ngā Tamariki me te Whānau.
+        \n3. Te whakawhanake i te mātauranga me te mōhio ki ngā mahi pāpori me te tika Māori mā te whakauru i te mātauranga Māori ki roto i te hoahoatanga taupānga me ngā tikanga rangahau.
+        \n4. Te whakatairanga i ngā hapori whai wāhi ki te ao whānui mā te tautoko i ngā tika me te oranga o ngā tamariki, me te whakamahi i te hangarau me ngā huarahi taketake.
+        \n5. Te whakangāwari i te mahi ngātahi me te whai wāhi o te hapori mā ngā tūāpapa matihiko me ngā kaupapa, te whakatuu i ngā pokapū mo te rangahau tonu me te kōrerorero mo te whanaketanga taketake me te oranga o ngā tamariki.
+    </string>
+
+
+    <!-- Team Section Headings -->
+    <string name="about_team_heading_english">Our Team</string>
+    <string name="about_team_heading_maori">Tō Mātou Tīma Hoahoa</string>
+    <string name="about_team_member_photo_desc">Team member profile photo placeholder</string>
+
+
+    <string name="label_mission">Mission (Summary):</string>
+    <string name="label_app_functionality">App Functionality:</string>
+
+    <!-- Language Shorthands for the Toggle -->
+    <string name="lang_english_short">Eng</string>
+    <string name="lang_maori_short">Māori</string>
+
+    <!-- App Summary Section Headings -->
+    <string name="about_app_description_heading_english">About AWAI: Awhi Whanau, Awhi Iwi</string>
+    <string name="about_app_description_heading_maori">Mō AWAI: Awhi Whanau, Awhi Iwi</string>
+
+
+
+    <!-- AWAI Mission Statement Summary - English -->
+    <string name="about_mission_english">
+        Our mission is to uphold Māori values in caring for tamariki, addressing systemic issues in social services through innovative digital solutions. Collaborating with Iwi and government, we aim to empower Whānau, advance Māori social work, and promote inclusive societies globally.
+    </string>
+
+    <!-- AWAI Mission Statement Summary Translation -->
+    <string name="about_mission_maori">
+        Ko tā mātou aronga matua he whakanui i ngā uaratanga Māori ki te manaaki tamariki, te whakatika i ngā take pūnaha i roto i ngā ratonga pāpori mā ngā otinga matihiko auaha. Mā te mahi ngātahi me ngā Iwi me te kāwanatanga, ko te whāinga matua he whakamana i te Whānau, he whakawhanake i te mahi pāpori Māori, me te whakatairanga i ngā hapori whai wāhi ki te ao whānui.
+    </string>
+
+    <!-- AWAI App Specific Functionaliy English -->
+    <string name="about_app_functionality_english">
+        The AWAI Quick Response app is a prototype solution designed to provide crucial information and immediate contact options related to the Escorting of Tamariki (5-12) and Rangatahi (13-17) from their place of care, supporting parents and caregivers. The app facilitates both quick crisis response and easy access to legal and procedural information regarding the Uplifting process.
+    </string>
+
+    <!-- AWAI App Specific Functionality Translation -->
+    <string name="about_app_functionality_maori">
+        He tauira otinga te taupānga AWAI Quick Response i hangaia hei tuku mōhiohio whai take me ngā huarahi whakapā tika e pā ana ki te Whakawai i ngā Tamariki (5-12) me ngā Rangatahi (13-17) mai i tō rātou wāhi manaaki, hei tautoko i ngā mātua me ngā kaitiaki. Ka whakarato te taupānga i te urupare tere i te wā o te raru me te uru ngawari ki ngā mōhiohio ture me te tukanga e pā ana ki te Whakawai.
+    </string>
+
+
+
+    <!-- Team Member Names-->
+    <string name="about_team_member_aum">Aum</string>
+    <string name="about_team_member_angus">Angus</string>
+    <string name="about_team_member_koell">Koell</string>
+    <string name="about_team_member_kooti">Kooti</string>
+    <string name="about_team_member_hamish">Hamish</string>
+
+    <!-- Team Member Roles  -->
+    <string name="team_role_aum_english">Lead Developer / App Architect</string>
+    <string name="team_role_aum_maori">Kairātaki Whakawhanake / Kaiwhakatakoto Hanga</string>
+    <string name="team_role_angus_english">UI/UX Designer / Researcher</string>
+    <string name="team_role_angus_maori">Kaihoahoa Atanga / Kairangahau</string>
+    <string name="team_role_koell_english">Frontend Developer / Tester</string>
+    <string name="team_role_koell_maori">Kaiwhakawhanake Mua / Kaiwhakamātau</string>
+    <string name="team_role_kooti_english">Content Specialist / Documentation</string>
+    <string name="team_role_kooti_maori">Kaitohunga Ihirangi / Tuhituhi</string>
+    <string name="team_role_hamish_english">Database Engineer / Backend Support</string>
+    <string name="team_role_hamish_maori">Kaiwhakahaere Raraunga / Tautoko Muri</string>
+</resources>
